@@ -14,7 +14,7 @@ Ier ej ne poar tabelln met werkwoordn en substantievn daj in 't doagelijkshe
 gebrukt, me suggesties vo vervaningn int plat west-vlams. Oj betere et, lat me
 weetn, ksmitn ze der geirn bie.
 
-| Werkwoord   | Hudig gebruk   | Vervaning     |
+| Werkwoord   | Hudig gebruk   | Vervanging    |
 |-------------|----------------|---------------|
 | init        | init           | begunt        |
 | clone       | clonet         | kloont        |
